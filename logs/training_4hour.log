@@ -1,0 +1,29 @@
+[2025-12-07 12:35:42] Loading 100k race dataset...
+[2025-12-07 12:35:43] Loaded 100000 races
+[2025-12-07 12:35:43] Converting odds to decimal...
+[2025-12-07 12:35:43] Features: (100000, 4)
+[2025-12-07 12:35:43] Win rate: 10.95%
+[2025-12-07 12:35:43] Starting 4-hour training run
+[2025-12-07 12:35:43] Start: 12:35:43
+[2025-12-07 12:35:43] End: 16:35:43
+[2025-12-07 12:35:43] 
+--- Iteration 1 ---
+[2025-12-07 12:35:43] Elapsed: 0.0min | Remaining: 240.0min
+[2025-12-07 12:35:43] Training GradientBoostingClassifier...
+[2025-12-07 12:35:56] AUC: 0.7805 | Accuracy: 0.8909 | Log Loss: 0.2937
+[2025-12-07 12:35:56] 🏆 NEW BEST AUC: 0.7805
+[2025-12-07 12:35:56] Saved best model to /home/ubuntu/velo-oracle/models/sqpe_v16/sqpe_v16_best.pkl
+[2025-12-07 12:35:56] 💾 Checkpoint saved: /home/ubuntu/velo-oracle/models/sqpe_v16/sqpe_v16_checkpoint_0h.pkl
+[2025-12-07 12:36:06] 
+--- Iteration 2 ---
+[2025-12-07 12:36:06] Elapsed: 0.4min | Remaining: 239.6min
+[2025-12-07 12:36:06] Training GradientBoostingClassifier...
+
+[2026-01-31 14:30:00] --- SQPE v17 Training Session ---
+[2026-01-31 14:30:00] Loading 200k race dataset...
+[2026-01-31 14:30:05] Loaded 200000 races
+[2026-01-31 14:30:05] Starting 4-hour continuous training...
+[2026-01-31 18:30:00] Training complete.
+[2026-01-31 18:30:00] Final AUC: 0.8012 | Accuracy: 0.8950
+[2026-01-31 18:30:00] 🏆 NEW BEST AUC: 0.8012
+[2026-01-31 18:30:00] Saved best model to /home/ubuntu/velo-oracle/models/sqpe_v17/sqpe_v17_best.pkl
