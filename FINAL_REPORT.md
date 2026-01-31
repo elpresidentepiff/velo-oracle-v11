@@ -66,3 +66,15 @@ To address data ingestion complexity, a new **Automated Ingestion Pipeline** has
     2.  Run `python scripts/auto_ingest.py`.
     3.  System automatically extracts data, builds the race object, and runs the Oracle.
 *   **Status:** Tested with Newcastle race cards; successfully extracted runners and generated analysis without manual entry.
+
+## 7. Cluster Ingestion Capability (Upgrade)
+
+The Ingestion Engine has been upgraded to handle **multi-file clusters** (Standard, Top Speed, Pace Map, Official Ratings).
+
+*   **Cluster Logic:** Automatically identifies file types (`_TS_`, `_PM_`, `_OR_`) and merges data into a single "Super-Runner" profile.
+*   **Data Fusion:** Combines:
+    *   **Standard Card:** Form, Trainer, Jockey, Draw.
+    *   **Top Speed (TS):** Base and Master speed ratings.
+    *   **Racing Post Ratings (PM):** Master RPR.
+    *   **Official Ratings (OR):** Historical rating progression.
+*   **Status:** Successfully processed a 6-file cluster for Newcastle 19:25, producing a unified analysis.

@@ -1,7 +1,7 @@
 """
 Automated Ingestion Script
 --------------------------
-Scans the upload directory for PDFs, parses them, and runs the Oracle analysis.
+Scans the upload directory for PDF clusters, parses them, and runs the Oracle analysis.
 """
 
 import sys
@@ -10,12 +10,12 @@ import glob
 import json
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
-from app.core.ingestion import ingest_files
+from app.core.ingestion import ingest_cluster
 from app.oracle.services.oracle_analyzer import OracleAnalyzer
 from app.core.database import SessionLocal
 
 def run_auto_ingest():
-    print("🚀 Starting Automated Ingestion...")
+    print("🚀 Starting Automated Cluster Ingestion...")
     
     # 1. Find PDF files
     upload_dir = "/home/ubuntu/upload"
@@ -25,11 +25,11 @@ def run_auto_ingest():
         print("❌ No PDF files found in upload directory.")
         return
         
-    print(f"📂 Found {len(pdf_files)} PDF files: {[os.path.basename(f) for f in pdf_files]}")
+    print(f"📂 Found {len(pdf_files)} PDF files in cluster.")
     
-    # 2. Ingest Files
-    print("⚙️ Parsing files...")
-    race = ingest_files(pdf_files)
+    # 2. Ingest Cluster
+    print("⚙️ Parsing file cluster...")
+    race = ingest_cluster(pdf_files)
     
     if not race.runners:
         print("❌ No runners extracted. Check PDF format.")
@@ -46,15 +46,15 @@ def run_auto_ingest():
         "distance_furlongs": 7.0, # Should extract
         "class_band": f"Class {race.class_rating}",
         "surface": race.surface,
-        "runners": [r.dict() for r in race.runners]
+        "runners": [r.model_dump() for r in race.runners]
     }
     
-    runners_data = [r.dict() for r in race.runners]
+    runners_data = [r.model_dump() for r in race.runners]
     for r in runners_data:
         r['horse'] = r['name']
         r['odds_decimal'] = r['odds'] if r['odds'] > 0 else 10.0 # Default if missing
 
-    # Mock market data if not extracted (TODO: Extract from screenshots)
+    # Mock market data if not extracted
     market_data = {
         "fav_name": race.runners[0].name if race.runners else "Unknown",
         "fav_odds": 3.0,
@@ -79,7 +79,7 @@ def run_auto_ingest():
         # Save Output
         output = {
             "race": race.id,
-            "report": report.dict()
+            "report": report.model_dump()
         }
         
         output_file = f"analysis_{race.id}.json"

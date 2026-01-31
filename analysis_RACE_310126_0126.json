@@ -1,0 +1,182 @@
+{
+  "race": "RACE_310126_0126",
+  "report": {
+    "client_view": {
+      "race_id": "RACE_310126_0126",
+      "meeting": "Newcastle (AW)",
+      "off_time": "2026-01-31 13:26:00",
+      "race_summary": "The market is anchored to the favourite due to narrative momentum, not underlying power metrics. Sectional patterns and pressure projections suggest the race will favour a mid-price stalker with late efficiency.",
+      "key_factors": {
+        "pace_complexion": "Likely to collapse early",
+        "mid_pack_efficiency_advantage": "+7.3%",
+        "draw_style_convergence": "High",
+        "favourite_vulnerability": "Elevated"
+      },
+      "primary_contender": {
+        "name": "Unknown",
+        "indicators": [
+          "efficiency spike",
+          "VETP regression alignment",
+          "strong negative-favourite correlation"
+        ]
+      },
+      "risk_notes": [
+        "Not a front-running race",
+        "Angles favour a patience ride with acceleration capability",
+        "The favourite is a liability in late-phase projections"
+      ],
+      "client_verdict": "There is measurable value away from the favourite. Expect a reshaped finish."
+    },
+    "oracle_view": {
+      "context": {
+        "race_id": "RACE_310126_0126",
+        "meeting": "Newcastle (AW)",
+        "off_time_utc": "2026-01-31 13:26:00",
+        "surface": "AW",
+        "distance_furlongs": 7.0,
+        "class_band": "Class 6",
+        "field_size": 7,
+        "market_snapshot": {
+          "fav_name": "STAND\nWins Plcs Runs RPR Wins Plcs Runs RPR\nLord Capulet",
+          "fav_odds": 3.0,
+          "fav_implied_prob": 0.33,
+          "overround_pct": 115.0,
+          "place_terms": "1/5 1-3"
+        }
+      },
+      "narrative": {
+        "primary_story": "Redemption run for STAND\nWins Plcs Runs RPR Wins Plcs Runs RPR\nLord Capulet dropping in class after excuses last time.",
+        "secondary_stories": [
+          "Course specialist returning to ideal conditions.",
+          "Unexposed 3yo stepping out of novice company."
+        ],
+        "hype_on_fav": 0.45,
+        "media_sync": 0.74,
+        "tipster_convergence": 0.69,
+        "drift_against_tips": true,
+        "early_blue_later_red": true,
+        "yard_mixed_messages": "medium",
+        "narrative_disruption_score": 66
+      },
+      "manipulation": {
+        "mpi_score": 45,
+        "class_switch_gaming": "low",
+        "schooling_possibility": "medium",
+        "handicap_plot_risk": "low",
+        "pace_sacrifice_risk": "low",
+        "sudden_early_steam_then_flat": true,
+        "late_fade_despite_good_news": true,
+        "liquidity_cluster_around_non_fav": false,
+        "oracle_mpi_note": "Fav may be carrying narrative more than intent; plot energy around a mid-price runner drawing money quietly."
+      },
+      "energy": {
+        "horse_profiles": [
+          {
+            "horse_name": "STAND\nWins Plcs Runs RPR Wins Plcs Runs RPR\nLord Capulet",
+            "engine_profile": "Honest plodder",
+            "effort_curve": "Builds gradually, lethal last 2f if unboxed",
+            "stress_response": "Responds to pressure, thrives in traffic",
+            "collapse_threshold_furlongs": 8.5,
+            "trip_resistance_index": 63,
+            "lane_preference": "Outside-mid",
+            "prior_energy_events": "Last race: under-asked, energy preserved; fitness trending up."
+          },
+          {
+            "horse_name": "Wins Plcs Runs RPR Wins Plcs Runs RPR\nMinshaar",
+            "engine_profile": "Honest plodder",
+            "effort_curve": "Builds gradually, lethal last 2f if unboxed",
+            "stress_response": "Responds to pressure, thrives in traffic",
+            "collapse_threshold_furlongs": 8.5,
+            "trip_resistance_index": 88,
+            "lane_preference": "Outside-mid",
+            "prior_energy_events": "Last race: under-asked, energy preserved; fitness trending up."
+          },
+          {
+            "horse_name": "Wins Plcs Runs RPR Wins Plcs Runs RPR\nBook Of Life",
+            "engine_profile": "Honest plodder",
+            "effort_curve": "Builds gradually, lethal last 2f if unboxed",
+            "stress_response": "Responds to pressure, thrives in traffic",
+            "collapse_threshold_furlongs": 8.5,
+            "trip_resistance_index": 77,
+            "lane_preference": "Outside-mid",
+            "prior_energy_events": "Last race: under-asked, energy preserved; fitness trending up."
+          },
+          {
+            "horse_name": "Wins Plcs Runs RPR Wins Plcs Runs RPR\nJkr Cobbler",
+            "engine_profile": "Honest plodder",
+            "effort_curve": "Builds gradually, lethal last 2f if unboxed",
+            "stress_response": "Responds to pressure, thrives in traffic",
+            "collapse_threshold_furlongs": 8.5,
+            "trip_resistance_index": 71,
+            "lane_preference": "Outside-mid",
+            "prior_energy_events": "Last race: under-asked, energy preserved; fitness trending up."
+          },
+          {
+            "horse_name": "Wins Plcs Runs RPR Wins Plcs Runs RPR\nCoramento",
+            "engine_profile": "Honest plodder",
+            "effort_curve": "Builds gradually, lethal last 2f if unboxed",
+            "stress_response": "Responds to pressure, thrives in traffic",
+            "collapse_threshold_furlongs": 8.5,
+            "trip_resistance_index": 88,
+            "lane_preference": "Outside-mid",
+            "prior_energy_events": "Last race: under-asked, energy preserved; fitness trending up."
+          }
+        ],
+        "dominant_engine_candidates": [],
+        "fragile_favourites": [],
+        "stress_sensitive_runners": [],
+        "oracle_energy_comment": "If the pace is honest and traffic develops, dominant engine is more likely to come from lines 3-5 than the marketed favourite."
+      },
+      "chaos": {
+        "chaos_bloom_probability": 25,
+        "large_field": "low",
+        "draw_clustering": "medium",
+        "raw_pace_conflict": "high",
+        "inexperienced_riders": "low",
+        "chaos_hot_zones": [
+          "2f-1f from home: high interference & lane-switch risk"
+        ],
+        "shock_winner_range_odds": "14-33",
+        "best_chaos_surfboard": [
+          "Stalker drawn 5-7",
+          "Buried closer with hard rider"
+        ]
+      },
+      "house": {
+        "comfortable_with_fav": true,
+        "liability_hedging_visible": "low",
+        "each_way_trap_set": "No",
+        "public_herd_on_short_price": "medium",
+        "sharp_money_cluster": "around 7-10.0",
+        "late_dumb_flow_expected": "medium",
+        "oracle_house_verdict": "House not afraid of the favourite. Stronger defensive posture around a mid-range price band suggests hidden respect for one of the 'second tier'."
+      },
+      "vetp": {
+        "matched_patterns": {},
+        "historical_events_triggered": [],
+        "learning_directives": {
+          "tighten_fake_fav_filter": false,
+          "highlight_mid_price_dominant_engine": true
+        }
+      },
+      "verdict": {
+        "integrity_score": 55,
+        "attack_doctrine": {
+          "doctrine_tag": "PROCEED_CAUTIOUSLY",
+          "suitable_modes": [
+            "SMALL_STAKE",
+            "PLACE_ONLY"
+          ]
+        },
+        "primary_threat_cluster": [
+          "Unknown"
+        ],
+        "oracle_sentence": "No clear structural edge detected. Race likely to follow market narrative."
+      },
+      "generated_at": "2026-01-31 22:32:31.149887",
+      "oracle_version": "1.0"
+    },
+    "report_id": "ORACLE_RACE_310126_0126",
+    "generated_at": "2026-01-31 22:32:31.149910"
+  }
+}
