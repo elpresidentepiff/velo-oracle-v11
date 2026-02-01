@@ -1,7 +1,7 @@
 """
 Automated Ingestion Script
 --------------------------
-Scans the upload directory for PDF clusters, parses them, and runs the Oracle analysis.
+Scans the upload directory for PDF clusters, parses them (Multi-Race), and runs the Oracle analysis.
 """
 
 import sys
@@ -15,7 +15,7 @@ from app.oracle.services.oracle_analyzer import OracleAnalyzer
 from app.core.database import SessionLocal
 
 def run_auto_ingest():
-    print("🚀 Starting Automated Cluster Ingestion...")
+    print("🚀 Starting Automated Cluster Ingestion (Multi-Race)...")
     
     # 1. Find PDF files
     upload_dir = "/home/ubuntu/upload"
@@ -29,64 +29,85 @@ def run_auto_ingest():
     
     # 2. Ingest Cluster
     print("⚙️ Parsing file cluster...")
-    race = ingest_cluster(pdf_files)
+    races = ingest_cluster(pdf_files)
     
-    if not race.runners:
-        print("❌ No runners extracted. Check PDF format.")
+    if not races:
+        print("❌ No races extracted. Check PDF format.")
         return
         
-    print(f"✅ Extracted Race: {race.name} ({race.time})")
-    print(f"✅ Found {len(race.runners)} runners.")
+    print(f"✅ Extracted {len(races)} Races.")
     
-    # 3. Prepare Data for Oracle
-    race_data = {
-        "race_id": race.id,
-        "meeting": race.venue,
-        "off_time": race.time,
-        "distance_furlongs": 7.0, # Should extract
-        "class_band": f"Class {race.class_rating}",
-        "surface": race.surface,
-        "runners": [r.model_dump() for r in race.runners]
-    }
+    all_reports = []
     
-    runners_data = [r.model_dump() for r in race.runners]
-    for r in runners_data:
-        r['horse'] = r['name']
-        r['odds_decimal'] = r['odds'] if r['odds'] > 0 else 10.0 # Default if missing
-
-    # Mock market data if not extracted
-    market_data = {
-        "fav_name": race.runners[0].name if race.runners else "Unknown",
-        "fav_odds": 3.0,
-        "fav_implied_prob": 0.33,
-        "overround_pct": 115.0,
-        "place_terms": "1/5 1-3"
-    }
-
-    # 4. Run Oracle Analysis
+    # 3. Run Oracle for each race
     print("\n🔮 Running Oracle Intelligence Layer...")
     db = SessionLocal()
     try:
         oracle = OracleAnalyzer(vetp_db_session=db)
-        report = oracle.analyze_race(race_data, runners_data, market_data)
         
-        dossier = report.oracle_view
-        
-        print(f"   MPI Score: {dossier.manipulation.mpi_score}/100")
-        print(f"   Narrative Score: {dossier.narrative.narrative_disruption_score}/100")
-        print(f"   Verdict: {dossier.verdict.oracle_sentence}")
-        
-        # Save Output
-        output = {
-            "race": race.id,
-            "report": report.model_dump()
-        }
-        
-        output_file = f"analysis_{race.id}.json"
-        with open(output_file, "w") as f:
-            json.dump(output, f, indent=2, default=str)
+        for race in races:
+            print(f"\n--- Analyzing {race.time.strftime('%H:%M')} {race.name} ---")
             
-        print(f"\n✅ Analysis Complete. Results saved to {output_file}")
+            race_data = {
+                "race_id": race.id,
+                "meeting": race.venue,
+                "off_time": race.time,
+                "distance_furlongs": 16.0, # Placeholder
+                "class_band": "Grade 1", # Placeholder
+                "surface": race.surface,
+                "runners": [r.model_dump() for r in race.runners]
+            }
+            
+            runners_data = [r.model_dump() for r in race.runners]
+            for r in runners_data:
+                r['horse'] = r['name']
+                r['odds_decimal'] = 10.0 # Default
+
+            # Mock market data
+            market_data = {
+                "fav_name": race.runners[0].name if race.runners else "Unknown",
+                "fav_odds": 3.0,
+                "fav_implied_prob": 0.33,
+                "overround_pct": 115.0,
+                "place_terms": "1/5 1-3"
+            }
+            
+            try:
+                report = oracle.analyze_race(race_data, runners_data, market_data)
+                dossier = report.oracle_view
+                
+                verdict_text = dossier.verdict.oracle_sentence
+                print(f"   Verdict: {verdict_text}")
+                
+                # Safely access attributes
+                dominant_engine = getattr(dossier.verdict, 'dominant_engine', 'N/A')
+                attack_doctrine = getattr(dossier.verdict, 'attack_doctrine', 'N/A')
+                
+                all_reports.append({
+                    "race": race.name,
+                    "time": race.time.strftime('%H:%M'),
+                    "verdict": verdict_text,
+                    "dominant_engine": dominant_engine,
+                    "attack_doctrine": attack_doctrine
+                })
+            except Exception as e:
+                print(f"   ❌ Analysis Failed: {e}")
+            
+        # Save Summary
+        with open("TOMORROW_BETTING_SUGGESTIONS.md", "w") as f:
+            f.write("# VÉLØ Oracle: Strategic Betting Suggestions\n")
+            f.write(f"**Date:** {races[0].time.strftime('%d %b %Y')}\n\n")
+            
+            # Sort by time
+            all_reports.sort(key=lambda x: x['time'])
+            
+            for rep in all_reports:
+                f.write(f"## {rep['time']} {rep['race']}\n")
+                f.write(f"**Verdict:** {rep['verdict']}\n")
+                f.write(f"**Target:** {rep['dominant_engine']}\n")
+                f.write(f"**Strategy:** {rep['attack_doctrine']}\n\n")
+                
+        print(f"\n✅ Full Card Analysis Complete. Report saved to TOMORROW_BETTING_SUGGESTIONS.md")
         
     finally:
         db.close()
