@@ -17,15 +17,17 @@ from app.core.database import SessionLocal
 def run_auto_ingest():
     print("🚀 Starting Automated Cluster Ingestion (Multi-Race)...")
     
-    # 1. Find PDF files
+    # 1. Find PDF files (Filter for Leopardstown only)
     upload_dir = "/home/ubuntu/upload"
-    pdf_files = glob.glob(os.path.join(upload_dir, "*.pdf"))
+    # Only pick files with "LEO" or "Leopardstown" in name
+    all_pdfs = glob.glob(os.path.join(upload_dir, "*.pdf"))
+    pdf_files = [f for f in all_pdfs if "LEO" in f or "Leopardstown" in f]
     
     if not pdf_files:
-        print("❌ No PDF files found in upload directory.")
+        print("❌ No Leopardstown PDF files found in upload directory.")
         return
         
-    print(f"📂 Found {len(pdf_files)} PDF files in cluster.")
+    print(f"📂 Found {len(pdf_files)} Leopardstown PDF files in cluster.")
     
     # 2. Ingest Cluster
     print("⚙️ Parsing file cluster...")
