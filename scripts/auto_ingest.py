@@ -17,17 +17,17 @@ from app.core.database import SessionLocal
 def run_auto_ingest():
     print("🚀 Starting Automated Cluster Ingestion (Multi-Race)...")
     
-    # 1. Find PDF files (Filter for Leopardstown only)
+    # 1. Find PDF files (Filter for Leopardstown Feb 02 only)
     upload_dir = "/home/ubuntu/upload"
-    # Only pick files with "LEO" or "Leopardstown" in name
+    # Only pick files with "LEO" and "20260202" in name
     all_pdfs = glob.glob(os.path.join(upload_dir, "*.pdf"))
-    pdf_files = [f for f in all_pdfs if "LEO" in f or "Leopardstown" in f]
+    pdf_files = [f for f in all_pdfs if "LEO" in f and "20260202" in f]
     
     if not pdf_files:
-        print("❌ No Leopardstown PDF files found in upload directory.")
+        print("❌ No Leopardstown PDF files for Feb 02 found in upload directory.")
         return
         
-    print(f"📂 Found {len(pdf_files)} Leopardstown PDF files in cluster.")
+    print(f"📂 Found {len(pdf_files)} Leopardstown PDF files for Feb 02.")
     
     # 2. Ingest Cluster
     print("⚙️ Parsing file cluster...")
@@ -39,6 +39,11 @@ def run_auto_ingest():
         
     print(f"✅ Extracted {len(races)} Races.")
     
+    # Load Live Odds (Optional - mock if missing for now)
+    live_odds = {}
+    # We don't have live odds for Feb 02 yet, so we'll skip loading the old file
+    # or load a new one if provided.
+    
     all_reports = []
     
     # 3. Run Oracle for each race
@@ -48,7 +53,8 @@ def run_auto_ingest():
         oracle = OracleAnalyzer(vetp_db_session=db)
         
         for race in races:
-            print(f"\n--- Analyzing {race.time.strftime('%H:%M')} {race.name} ---")
+            race_time_str = race.time.strftime('%H:%M')
+            print(f"\n--- Analyzing {race_time_str} {race.name} ---")
             
             race_data = {
                 "race_id": race.id,
@@ -61,15 +67,18 @@ def run_auto_ingest():
             }
             
             runners_data = [r.model_dump() for r in race.runners]
+            
+            # Inject Mock Odds (Default 10.0) since we don't have live odds yet
+            # This allows the engine to identify structural targets even without price
             for r in runners_data:
                 r['horse'] = r['name']
-                r['odds_decimal'] = 10.0 # Default
+                r['odds_decimal'] = 10.0 
 
-            # Mock market data
+            # Market data
             market_data = {
-                "fav_name": race.runners[0].name if race.runners else "Unknown",
-                "fav_odds": 3.0,
-                "fav_implied_prob": 0.33,
+                "fav_name": "Unknown",
+                "fav_odds": 10.0,
+                "fav_implied_prob": 0.1,
                 "overround_pct": 115.0,
                 "place_terms": "1/5 1-3"
             }
@@ -87,7 +96,7 @@ def run_auto_ingest():
                 
                 all_reports.append({
                     "race": race.name,
-                    "time": race.time.strftime('%H:%M'),
+                    "time": race_time_str,
                     "verdict": verdict_text,
                     "dominant_engine": dominant_engine,
                     "attack_doctrine": attack_doctrine
@@ -96,9 +105,10 @@ def run_auto_ingest():
                 print(f"   ❌ Analysis Failed: {e}")
             
         # Save Summary
-        with open("TOMORROW_BETTING_SUGGESTIONS.md", "w") as f:
-            f.write("# VÉLØ Oracle: Strategic Betting Suggestions\n")
-            f.write(f"**Date:** {races[0].time.strftime('%d %b %Y')}\n\n")
+        with open("TODAY_BETTING_SUGGESTIONS.md", "w") as f:
+            f.write("# VÉLØ Oracle: Strategic Betting Suggestions (Feb 02)\n")
+            f.write(f"**Date:** {races[0].time.strftime('%d %b %Y')}\n")
+            f.write("**Note:** Analysis based on structural data (Speed, Ratings, Form). Live odds not yet integrated.\n\n")
             
             # Sort by time
             all_reports.sort(key=lambda x: x['time'])
@@ -109,7 +119,7 @@ def run_auto_ingest():
                 f.write(f"**Target:** {rep['dominant_engine']}\n")
                 f.write(f"**Strategy:** {rep['attack_doctrine']}\n\n")
                 
-        print(f"\n✅ Full Card Analysis Complete. Report saved to TOMORROW_BETTING_SUGGESTIONS.md")
+        print(f"\n✅ Full Card Analysis Complete. Report saved to TODAY_BETTING_SUGGESTIONS.md")
         
     finally:
         db.close()
