@@ -1,0 +1,82 @@
+{
+  "race_id": "cheltenham_20260312_r05",
+  "engine": "VELO_v11",
+  "race_number": 5,
+  "time": "16:00",
+  "title": "Ryanair Chase (Grade 1) \u2014 Festival Trophy",
+  "distance": "2m4.5f",
+  "going": "GOOD",
+  "runners": 9,
+  "chaos_score": 22,
+  "regime": "standard",
+  "bayes_top3": [
+    {
+      "name": "Fact To File",
+      "prob": 0.3321
+    },
+    {
+      "name": "Jonbon",
+      "prob": 0.2242
+    },
+    {
+      "name": "Banbridge",
+      "prob": 0.1861
+    }
+  ],
+  "final_probs_top3": [
+    {
+      "name": "Fact To File",
+      "prob": 0.3321
+    },
+    {
+      "name": "Jonbon",
+      "prob": 0.2242
+    },
+    {
+      "name": "Banbridge",
+      "prob": 0.1861
+    }
+  ],
+  "decisions": [
+    {
+      "name": "Jonbon",
+      "bet_type": "BACK",
+      "prob": 0.2242,
+      "implied_prob": 0.1333,
+      "edge": 0.0908,
+      "sp": 7.5,
+      "stake_units": 26.21,
+      "confidence": "MEDIUM",
+      "reasoning": "Value: model 0.224 vs market 0.133 (edge 0.091)"
+    },
+    {
+      "name": "Fact To File",
+      "bet_type": "LAY",
+      "prob": 0.3321,
+      "implied_prob": 0.578,
+      "edge": -0.2459,
+      "sp": 1.73,
+      "stake_units": 1.0,
+      "confidence": "HIGH",
+      "reasoning": "Lay: overbet, model 0.332 vs market 0.578"
+    }
+  ],
+  "doctrines_triggered": [
+    "VETP_ECHO"
+  ],
+  "doctrine_details": [
+    {
+      "mode": "VETP_ECHO",
+      "meaning": "Historical pattern match: dual data consensus.",
+      "position": "Apply VETP memory bonus to Fact To File.",
+      "runner": "Fact To File"
+    }
+  ],
+  "verdict": "STRIKE",
+  "confidence": "MEDIUM",
+  "top_strike": "Jonbon",
+  "each_way_pick": null,
+  "lay_alert": "Fact To File",
+  "reasoning": "Value: model 0.224 vs market 0.133 (edge 0.091)",
+  "engine_timestamp": "2026-03-11T22:06:57.953941"
+}

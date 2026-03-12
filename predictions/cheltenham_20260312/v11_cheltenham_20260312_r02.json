@@ -1,0 +1,84 @@
+{
+  "race_id": "cheltenham_20260312_r02",
+  "engine": "VELO_v11",
+  "race_number": 2,
+  "time": "14:00",
+  "title": "Jack Richards Novices' Limited Handicap Chase (Grade 2) \u2014 Golden Miller",
+  "distance": "2m4.5f",
+  "going": "GOOD",
+  "runners": 19,
+  "chaos_score": 46,
+  "regime": "standard",
+  "bayes_top3": [
+    {
+      "name": "Sixmilebridge",
+      "prob": 0.2453
+    },
+    {
+      "name": "Regent's Stroll",
+      "prob": 0.2329
+    },
+    {
+      "name": "Jordans Cross",
+      "prob": 0.2105
+    }
+  ],
+  "final_probs_top3": [
+    {
+      "name": "Sixmilebridge",
+      "prob": 0.2453
+    },
+    {
+      "name": "Regent's Stroll",
+      "prob": 0.2329
+    },
+    {
+      "name": "Jordans Cross",
+      "prob": 0.2105
+    }
+  ],
+  "decisions": [
+    {
+      "name": "Sixmilebridge",
+      "bet_type": "BACK",
+      "prob": 0.2453,
+      "implied_prob": 0.1333,
+      "edge": 0.112,
+      "sp": 7.5,
+      "stake_units": 32.3,
+      "confidence": "HIGH",
+      "reasoning": "Value: model 0.245 vs market 0.133 (edge 0.112)"
+    },
+    {
+      "name": "Jordans Cross",
+      "bet_type": "BACK",
+      "prob": 0.2105,
+      "implied_prob": 0.1538,
+      "edge": 0.0566,
+      "sp": 6.5,
+      "stake_units": 16.72,
+      "confidence": "MEDIUM",
+      "reasoning": "Value: model 0.210 vs market 0.154 (edge 0.057)"
+    },
+    {
+      "name": "Regent's Stroll",
+      "bet_type": "BACK",
+      "prob": 0.2329,
+      "implied_prob": 0.1818,
+      "edge": 0.0511,
+      "sp": 5.5,
+      "stake_units": 15.6,
+      "confidence": "MEDIUM",
+      "reasoning": "Value: model 0.233 vs market 0.182 (edge 0.051)"
+    }
+  ],
+  "doctrines_triggered": [],
+  "doctrine_details": [],
+  "verdict": "STRIKE",
+  "confidence": "HIGH",
+  "top_strike": "Sixmilebridge",
+  "each_way_pick": "Jordans Cross",
+  "lay_alert": null,
+  "reasoning": "Value: model 0.245 vs market 0.133 (edge 0.112)",
+  "engine_timestamp": "2026-03-11T22:06:57.953034"
+}

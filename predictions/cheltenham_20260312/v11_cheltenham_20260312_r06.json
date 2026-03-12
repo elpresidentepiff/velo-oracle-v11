@@ -1,0 +1,104 @@
+{
+  "race_id": "cheltenham_20260312_r06",
+  "engine": "VELO_v11",
+  "race_number": 6,
+  "time": "16:40",
+  "title": "Pertemps Network Final Handicap Hurdle (Premier Handicap)",
+  "distance": "3m",
+  "going": "GOOD",
+  "runners": 24,
+  "chaos_score": 64,
+  "regime": "chaos",
+  "bayes_top3": [
+    {
+      "name": "Electric Mason",
+      "prob": 0.2236
+    },
+    {
+      "name": "C'Est Different",
+      "prob": 0.2091
+    },
+    {
+      "name": "Bold Endeavour",
+      "prob": 0.1365
+    }
+  ],
+  "final_probs_top3": [
+    {
+      "name": "Electric Mason",
+      "prob": 0.2236
+    },
+    {
+      "name": "C'Est Different",
+      "prob": 0.2091
+    },
+    {
+      "name": "Bold Endeavour",
+      "prob": 0.1365
+    }
+  ],
+  "decisions": [
+    {
+      "name": "Electric Mason",
+      "bet_type": "BACK",
+      "prob": 0.2236,
+      "implied_prob": 0.0909,
+      "edge": 0.1327,
+      "sp": 11.0,
+      "stake_units": 36.49,
+      "confidence": "HIGH",
+      "reasoning": "Value: model 0.224 vs market 0.091 (edge 0.133)"
+    },
+    {
+      "name": "C'Est Different",
+      "bet_type": "BACK",
+      "prob": 0.2091,
+      "implied_prob": 0.125,
+      "edge": 0.0841,
+      "sp": 8.0,
+      "stake_units": 24.03,
+      "confidence": "MEDIUM",
+      "reasoning": "Value: model 0.209 vs market 0.125 (edge 0.084)"
+    },
+    {
+      "name": "Absolutely Doyen",
+      "bet_type": "BACK",
+      "prob": 0.1333,
+      "implied_prob": 0.0667,
+      "edge": 0.0666,
+      "sp": 15.0,
+      "stake_units": 17.85,
+      "confidence": "MEDIUM",
+      "reasoning": "Value: model 0.133 vs market 0.067 (edge 0.067)"
+    },
+    {
+      "name": "Staffordshire Knot",
+      "bet_type": "BACK",
+      "prob": 0.1115,
+      "implied_prob": 0.0588,
+      "edge": 0.0527,
+      "sp": 17.0,
+      "stake_units": 13.99,
+      "confidence": "MEDIUM",
+      "reasoning": "Value: model 0.111 vs market 0.059 (edge 0.053)"
+    }
+  ],
+  "doctrines_triggered": [
+    "CHAOS_BLOOM"
+  ],
+  "doctrine_details": [
+    {
+      "mode": "CHAOS_BLOOM",
+      "meaning": "Race is in chaos regime \u2014 high uncertainty.",
+      "position": "Reduce stakes or avoid. No reliable engine identified.",
+      "runner": null
+    }
+  ],
+  "verdict": "STRIKE",
+  "confidence": "HIGH",
+  "top_strike": "Electric Mason",
+  "each_way_pick": "C'Est Different",
+  "lay_alert": null,
+  "reasoning": "Value: model 0.224 vs market 0.091 (edge 0.133)",
+  "engine_timestamp": "2026-03-11T22:06:57.954218"
+}

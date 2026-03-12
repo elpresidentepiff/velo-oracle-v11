@@ -1,0 +1,100 @@
+{
+  "race_id": "cheltenham_20260312_r07",
+  "engine": "VELO_v11",
+  "race_number": 7,
+  "time": "17:20",
+  "title": "Kim Muir Challenge Cup \u2014 Amateur Jockeys' Handicap Chase",
+  "distance": "3m2.5f",
+  "going": "GOOD",
+  "runners": 24,
+  "chaos_score": 61,
+  "regime": "chaos",
+  "bayes_top3": [
+    {
+      "name": "Monbeg Genius",
+      "prob": 0.2916
+    },
+    {
+      "name": "Prends Garde A Toi",
+      "prob": 0.2146
+    },
+    {
+      "name": "Herakles Westwood",
+      "prob": 0.164
+    }
+  ],
+  "final_probs_top3": [
+    {
+      "name": "Monbeg Genius",
+      "prob": 0.2916
+    },
+    {
+      "name": "Prends Garde A Toi",
+      "prob": 0.2146
+    },
+    {
+      "name": "Herakles Westwood",
+      "prob": 0.164
+    }
+  ],
+  "decisions": [
+    {
+      "name": "Monbeg Genius",
+      "bet_type": "BACK",
+      "prob": 0.2916,
+      "implied_prob": 0.0294,
+      "edge": 0.2621,
+      "sp": 34.0,
+      "stake_units": 67.52,
+      "confidence": "HIGH",
+      "reasoning": "Value: model 0.292 vs market 0.029 (edge 0.262)"
+    },
+    {
+      "name": "Prends Garde A Toi",
+      "bet_type": "BACK",
+      "prob": 0.2146,
+      "implied_prob": 0.0833,
+      "edge": 0.1312,
+      "sp": 12.0,
+      "stake_units": 35.79,
+      "confidence": "HIGH",
+      "reasoning": "Value: model 0.215 vs market 0.083 (edge 0.131)"
+    },
+    {
+      "name": "Herakles Westwood",
+      "bet_type": "BACK",
+      "prob": 0.164,
+      "implied_prob": 0.1,
+      "edge": 0.064,
+      "sp": 10.0,
+      "stake_units": 17.79,
+      "confidence": "MEDIUM",
+      "reasoning": "Value: model 0.164 vs market 0.100 (edge 0.064)"
+    }
+  ],
+  "doctrines_triggered": [
+    "CHAOS_BLOOM",
+    "VETP_ECHO"
+  ],
+  "doctrine_details": [
+    {
+      "mode": "CHAOS_BLOOM",
+      "meaning": "Race is in chaos regime \u2014 high uncertainty.",
+      "position": "Reduce stakes or avoid. No reliable engine identified.",
+      "runner": null
+    },
+    {
+      "mode": "VETP_ECHO",
+      "meaning": "Historical pattern match: dual data consensus.",
+      "position": "Apply VETP memory bonus to Monbeg Genius.",
+      "runner": "Monbeg Genius"
+    }
+  ],
+  "verdict": "STRIKE",
+  "confidence": "HIGH",
+  "top_strike": "Monbeg Genius",
+  "each_way_pick": "Prends Garde A Toi",
+  "lay_alert": null,
+  "reasoning": "Value: model 0.292 vs market 0.029 (edge 0.262)",
+  "engine_timestamp": "2026-03-11T22:06:57.954494"
+}

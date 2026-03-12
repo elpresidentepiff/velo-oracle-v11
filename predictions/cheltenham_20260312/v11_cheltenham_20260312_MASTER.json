@@ -1,0 +1,626 @@
+{
+  "meeting": "Cheltenham",
+  "date": "2026-03-12",
+  "engine": "VELO_v11",
+  "generated": "2026-03-11T22:06:57.954706",
+  "total_races": 7,
+  "strikes": 7,
+  "quarantines": 0,
+  "high_confidence": 3,
+  "races": [
+    {
+      "race_id": "cheltenham_20260312_r01",
+      "engine": "VELO_v11",
+      "race_number": 1,
+      "time": "13:20",
+      "title": "Ryanair Mares' Novices' Hurdle (Grade 2) \u2014 Dawn Run",
+      "distance": "2m1f",
+      "going": "GOOD",
+      "runners": 22,
+      "chaos_score": 58,
+      "regime": "chaos",
+      "bayes_top3": [
+        {
+          "name": "Bambino Fever",
+          "prob": 0.4028
+        },
+        {
+          "name": "Oldschool Outlaw",
+          "prob": 0.2873
+        },
+        {
+          "name": "Carrigmoornaspruce",
+          "prob": 0.1609
+        }
+      ],
+      "final_probs_top3": [
+        {
+          "name": "Bambino Fever",
+          "prob": 0.4028
+        },
+        {
+          "name": "Oldschool Outlaw",
+          "prob": 0.2873
+        },
+        {
+          "name": "Carrigmoornaspruce",
+          "prob": 0.1609
+        }
+      ],
+      "decisions": [
+        {
+          "name": "Oldschool Outlaw",
+          "bet_type": "BACK",
+          "prob": 0.2873,
+          "implied_prob": 0.2,
+          "edge": 0.0873,
+          "sp": 5.0,
+          "stake_units": 27.3,
+          "confidence": "MEDIUM",
+          "reasoning": "Value: model 0.287 vs market 0.200 (edge 0.087)"
+        },
+        {
+          "name": "Carrigmoornaspruce",
+          "bet_type": "BACK",
+          "prob": 0.1609,
+          "implied_prob": 0.0833,
+          "edge": 0.0776,
+          "sp": 12.0,
+          "stake_units": 21.17,
+          "confidence": "MEDIUM",
+          "reasoning": "Value: model 0.161 vs market 0.083 (edge 0.078)"
+        }
+      ],
+      "doctrines_triggered": [
+        "DOMINANT_ENGINE",
+        "CHAOS_BLOOM"
+      ],
+      "doctrine_details": [
+        {
+          "mode": "DOMINANT_ENGINE",
+          "meaning": "One horse dominates the probability field.",
+          "position": "Back Bambino Fever \u2014 clear engine advantage.",
+          "runner": "Bambino Fever"
+        },
+        {
+          "mode": "CHAOS_BLOOM",
+          "meaning": "Race is in chaos regime \u2014 high uncertainty.",
+          "position": "Reduce stakes or avoid. No reliable engine identified.",
+          "runner": null
+        }
+      ],
+      "verdict": "STRIKE",
+      "confidence": "MEDIUM",
+      "top_strike": "Oldschool Outlaw",
+      "each_way_pick": "Carrigmoornaspruce",
+      "lay_alert": null,
+      "reasoning": "Value: model 0.287 vs market 0.200 (edge 0.087)",
+      "engine_timestamp": "2026-03-11T22:06:57.952640"
+    },
+    {
+      "race_id": "cheltenham_20260312_r02",
+      "engine": "VELO_v11",
+      "race_number": 2,
+      "time": "14:00",
+      "title": "Jack Richards Novices' Limited Handicap Chase (Grade 2) \u2014 Golden Miller",
+      "distance": "2m4.5f",
+      "going": "GOOD",
+      "runners": 19,
+      "chaos_score": 46,
+      "regime": "standard",
+      "bayes_top3": [
+        {
+          "name": "Sixmilebridge",
+          "prob": 0.2453
+        },
+        {
+          "name": "Regent's Stroll",
+          "prob": 0.2329
+        },
+        {
+          "name": "Jordans Cross",
+          "prob": 0.2105
+        }
+      ],
+      "final_probs_top3": [
+        {
+          "name": "Sixmilebridge",
+          "prob": 0.2453
+        },
+        {
+          "name": "Regent's Stroll",
+          "prob": 0.2329
+        },
+        {
+          "name": "Jordans Cross",
+          "prob": 0.2105
+        }
+      ],
+      "decisions": [
+        {
+          "name": "Sixmilebridge",
+          "bet_type": "BACK",
+          "prob": 0.2453,
+          "implied_prob": 0.1333,
+          "edge": 0.112,
+          "sp": 7.5,
+          "stake_units": 32.3,
+          "confidence": "HIGH",
+          "reasoning": "Value: model 0.245 vs market 0.133 (edge 0.112)"
+        },
+        {
+          "name": "Jordans Cross",
+          "bet_type": "BACK",
+          "prob": 0.2105,
+          "implied_prob": 0.1538,
+          "edge": 0.0566,
+          "sp": 6.5,
+          "stake_units": 16.72,
+          "confidence": "MEDIUM",
+          "reasoning": "Value: model 0.210 vs market 0.154 (edge 0.057)"
+        },
+        {
+          "name": "Regent's Stroll",
+          "bet_type": "BACK",
+          "prob": 0.2329,
+          "implied_prob": 0.1818,
+          "edge": 0.0511,
+          "sp": 5.5,
+          "stake_units": 15.6,
+          "confidence": "MEDIUM",
+          "reasoning": "Value: model 0.233 vs market 0.182 (edge 0.051)"
+        }
+      ],
+      "doctrines_triggered": [],
+      "doctrine_details": [],
+      "verdict": "STRIKE",
+      "confidence": "HIGH",
+      "top_strike": "Sixmilebridge",
+      "each_way_pick": "Jordans Cross",
+      "lay_alert": null,
+      "reasoning": "Value: model 0.245 vs market 0.133 (edge 0.112)",
+      "engine_timestamp": "2026-03-11T22:06:57.953034"
+    },
+    {
+      "race_id": "cheltenham_20260312_r03",
+      "engine": "VELO_v11",
+      "race_number": 3,
+      "time": "14:40",
+      "title": "Close Brothers Mares' Hurdle (Grade 1) \u2014 David Nicholson",
+      "distance": "2m4.5f",
+      "going": "GOOD",
+      "runners": 7,
+      "chaos_score": 9,
+      "regime": "standard",
+      "bayes_top3": [
+        {
+          "name": "Wodhooh",
+          "prob": 0.3473
+        },
+        {
+          "name": "Jade De Grugy",
+          "prob": 0.2876
+        },
+        {
+          "name": "Take No Chances",
+          "prob": 0.1985
+        }
+      ],
+      "final_probs_top3": [
+        {
+          "name": "Wodhooh",
+          "prob": 0.3473
+        },
+        {
+          "name": "Jade De Grugy",
+          "prob": 0.2876
+        },
+        {
+          "name": "Take No Chances",
+          "prob": 0.1985
+        }
+      ],
+      "decisions": [
+        {
+          "name": "Take No Chances",
+          "bet_type": "BACK",
+          "prob": 0.1985,
+          "implied_prob": 0.1,
+          "edge": 0.0985,
+          "sp": 10.0,
+          "stake_units": 27.37,
+          "confidence": "MEDIUM",
+          "reasoning": "Value: model 0.199 vs market 0.100 (edge 0.099)"
+        },
+        {
+          "name": "Feet Of A Dancer",
+          "bet_type": "BACK",
+          "prob": 0.1665,
+          "implied_prob": 0.1111,
+          "edge": 0.0554,
+          "sp": 9.0,
+          "stake_units": 15.59,
+          "confidence": "MEDIUM",
+          "reasoning": "Value: model 0.167 vs market 0.111 (edge 0.055)"
+        },
+        {
+          "name": "Wodhooh",
+          "bet_type": "LAY",
+          "prob": 0.3473,
+          "implied_prob": 0.5556,
+          "edge": -0.2082,
+          "sp": 1.8,
+          "stake_units": 1.0,
+          "confidence": "HIGH",
+          "reasoning": "Lay: overbet, model 0.347 vs market 0.556"
+        }
+      ],
+      "doctrines_triggered": [
+        "VETP_ECHO"
+      ],
+      "doctrine_details": [
+        {
+          "mode": "VETP_ECHO",
+          "meaning": "Historical pattern match: dual data consensus.",
+          "position": "Apply VETP memory bonus to Take No Chances.",
+          "runner": "Take No Chances"
+        }
+      ],
+      "verdict": "STRIKE",
+      "confidence": "MEDIUM",
+      "top_strike": "Take No Chances",
+      "each_way_pick": "Feet Of A Dancer",
+      "lay_alert": "Wodhooh",
+      "reasoning": "Value: model 0.199 vs market 0.100 (edge 0.099)",
+      "engine_timestamp": "2026-03-11T22:06:57.953313"
+    },
+    {
+      "race_id": "cheltenham_20260312_r04",
+      "engine": "VELO_v11",
+      "race_number": 4,
+      "time": "15:20",
+      "title": "Paddy Power Stayers' Hurdle (Grade 1)",
+      "distance": "3m",
+      "going": "GOOD",
+      "runners": 11,
+      "chaos_score": 25,
+      "regime": "standard",
+      "bayes_top3": [
+        {
+          "name": "Teahupoo",
+          "prob": 0.2107
+        },
+        {
+          "name": "Impose Toi",
+          "prob": 0.1483
+        },
+        {
+          "name": "Honesty Policy",
+          "prob": 0.1475
+        }
+      ],
+      "final_probs_top3": [
+        {
+          "name": "Teahupoo",
+          "prob": 0.2107
+        },
+        {
+          "name": "Impose Toi",
+          "prob": 0.1483
+        },
+        {
+          "name": "Honesty Policy",
+          "prob": 0.1475
+        }
+      ],
+      "decisions": [
+        {
+          "name": "Impose Toi",
+          "bet_type": "BACK",
+          "prob": 0.1483,
+          "implied_prob": 0.0909,
+          "edge": 0.0574,
+          "sp": 11.0,
+          "stake_units": 15.78,
+          "confidence": "MEDIUM",
+          "reasoning": "Value: model 0.148 vs market 0.091 (edge 0.057)"
+        }
+      ],
+      "doctrines_triggered": [],
+      "doctrine_details": [],
+      "verdict": "STRIKE",
+      "confidence": "MEDIUM",
+      "top_strike": "Impose Toi",
+      "each_way_pick": null,
+      "lay_alert": null,
+      "reasoning": "Value: model 0.148 vs market 0.091 (edge 0.057)",
+      "engine_timestamp": "2026-03-11T22:06:57.953618"
+    },
+    {
+      "race_id": "cheltenham_20260312_r05",
+      "engine": "VELO_v11",
+      "race_number": 5,
+      "time": "16:00",
+      "title": "Ryanair Chase (Grade 1) \u2014 Festival Trophy",
+      "distance": "2m4.5f",
+      "going": "GOOD",
+      "runners": 9,
+      "chaos_score": 22,
+      "regime": "standard",
+      "bayes_top3": [
+        {
+          "name": "Fact To File",
+          "prob": 0.3321
+        },
+        {
+          "name": "Jonbon",
+          "prob": 0.2242
+        },
+        {
+          "name": "Banbridge",
+          "prob": 0.1861
+        }
+      ],
+      "final_probs_top3": [
+        {
+          "name": "Fact To File",
+          "prob": 0.3321
+        },
+        {
+          "name": "Jonbon",
+          "prob": 0.2242
+        },
+        {
+          "name": "Banbridge",
+          "prob": 0.1861
+        }
+      ],
+      "decisions": [
+        {
+          "name": "Jonbon",
+          "bet_type": "BACK",
+          "prob": 0.2242,
+          "implied_prob": 0.1333,
+          "edge": 0.0908,
+          "sp": 7.5,
+          "stake_units": 26.21,
+          "confidence": "MEDIUM",
+          "reasoning": "Value: model 0.224 vs market 0.133 (edge 0.091)"
+        },
+        {
+          "name": "Fact To File",
+          "bet_type": "LAY",
+          "prob": 0.3321,
+          "implied_prob": 0.578,
+          "edge": -0.2459,
+          "sp": 1.73,
+          "stake_units": 1.0,
+          "confidence": "HIGH",
+          "reasoning": "Lay: overbet, model 0.332 vs market 0.578"
+        }
+      ],
+      "doctrines_triggered": [
+        "VETP_ECHO"
+      ],
+      "doctrine_details": [
+        {
+          "mode": "VETP_ECHO",
+          "meaning": "Historical pattern match: dual data consensus.",
+          "position": "Apply VETP memory bonus to Fact To File.",
+          "runner": "Fact To File"
+        }
+      ],
+      "verdict": "STRIKE",
+      "confidence": "MEDIUM",
+      "top_strike": "Jonbon",
+      "each_way_pick": null,
+      "lay_alert": "Fact To File",
+      "reasoning": "Value: model 0.224 vs market 0.133 (edge 0.091)",
+      "engine_timestamp": "2026-03-11T22:06:57.953941"
+    },
+    {
+      "race_id": "cheltenham_20260312_r06",
+      "engine": "VELO_v11",
+      "race_number": 6,
+      "time": "16:40",
+      "title": "Pertemps Network Final Handicap Hurdle (Premier Handicap)",
+      "distance": "3m",
+      "going": "GOOD",
+      "runners": 24,
+      "chaos_score": 64,
+      "regime": "chaos",
+      "bayes_top3": [
+        {
+          "name": "Electric Mason",
+          "prob": 0.2236
+        },
+        {
+          "name": "C'Est Different",
+          "prob": 0.2091
+        },
+        {
+          "name": "Bold Endeavour",
+          "prob": 0.1365
+        }
+      ],
+      "final_probs_top3": [
+        {
+          "name": "Electric Mason",
+          "prob": 0.2236
+        },
+        {
+          "name": "C'Est Different",
+          "prob": 0.2091
+        },
+        {
+          "name": "Bold Endeavour",
+          "prob": 0.1365
+        }
+      ],
+      "decisions": [
+        {
+          "name": "Electric Mason",
+          "bet_type": "BACK",
+          "prob": 0.2236,
+          "implied_prob": 0.0909,
+          "edge": 0.1327,
+          "sp": 11.0,
+          "stake_units": 36.49,
+          "confidence": "HIGH",
+          "reasoning": "Value: model 0.224 vs market 0.091 (edge 0.133)"
+        },
+        {
+          "name": "C'Est Different",
+          "bet_type": "BACK",
+          "prob": 0.2091,
+          "implied_prob": 0.125,
+          "edge": 0.0841,
+          "sp": 8.0,
+          "stake_units": 24.03,
+          "confidence": "MEDIUM",
+          "reasoning": "Value: model 0.209 vs market 0.125 (edge 0.084)"
+        },
+        {
+          "name": "Absolutely Doyen",
+          "bet_type": "BACK",
+          "prob": 0.1333,
+          "implied_prob": 0.0667,
+          "edge": 0.0666,
+          "sp": 15.0,
+          "stake_units": 17.85,
+          "confidence": "MEDIUM",
+          "reasoning": "Value: model 0.133 vs market 0.067 (edge 0.067)"
+        },
+        {
+          "name": "Staffordshire Knot",
+          "bet_type": "BACK",
+          "prob": 0.1115,
+          "implied_prob": 0.0588,
+          "edge": 0.0527,
+          "sp": 17.0,
+          "stake_units": 13.99,
+          "confidence": "MEDIUM",
+          "reasoning": "Value: model 0.111 vs market 0.059 (edge 0.053)"
+        }
+      ],
+      "doctrines_triggered": [
+        "CHAOS_BLOOM"
+      ],
+      "doctrine_details": [
+        {
+          "mode": "CHAOS_BLOOM",
+          "meaning": "Race is in chaos regime \u2014 high uncertainty.",
+          "position": "Reduce stakes or avoid. No reliable engine identified.",
+          "runner": null
+        }
+      ],
+      "verdict": "STRIKE",
+      "confidence": "HIGH",
+      "top_strike": "Electric Mason",
+      "each_way_pick": "C'Est Different",
+      "lay_alert": null,
+      "reasoning": "Value: model 0.224 vs market 0.091 (edge 0.133)",
+      "engine_timestamp": "2026-03-11T22:06:57.954218"
+    },
+    {
+      "race_id": "cheltenham_20260312_r07",
+      "engine": "VELO_v11",
+      "race_number": 7,
+      "time": "17:20",
+      "title": "Kim Muir Challenge Cup \u2014 Amateur Jockeys' Handicap Chase",
+      "distance": "3m2.5f",
+      "going": "GOOD",
+      "runners": 24,
+      "chaos_score": 61,
+      "regime": "chaos",
+      "bayes_top3": [
+        {
+          "name": "Monbeg Genius",
+          "prob": 0.2916
+        },
+        {
+          "name": "Prends Garde A Toi",
+          "prob": 0.2146
+        },
+        {
+          "name": "Herakles Westwood",
+          "prob": 0.164
+        }
+      ],
+      "final_probs_top3": [
+        {
+          "name": "Monbeg Genius",
+          "prob": 0.2916
+        },
+        {
+          "name": "Prends Garde A Toi",
+          "prob": 0.2146
+        },
+        {
+          "name": "Herakles Westwood",
+          "prob": 0.164
+        }
+      ],
+      "decisions": [
+        {
+          "name": "Monbeg Genius",
+          "bet_type": "BACK",
+          "prob": 0.2916,
+          "implied_prob": 0.0294,
+          "edge": 0.2621,
+          "sp": 34.0,
+          "stake_units": 67.52,
+          "confidence": "HIGH",
+          "reasoning": "Value: model 0.292 vs market 0.029 (edge 0.262)"
+        },
+        {
+          "name": "Prends Garde A Toi",
+          "bet_type": "BACK",
+          "prob": 0.2146,
+          "implied_prob": 0.0833,
+          "edge": 0.1312,
+          "sp": 12.0,
+          "stake_units": 35.79,
+          "confidence": "HIGH",
+          "reasoning": "Value: model 0.215 vs market 0.083 (edge 0.131)"
+        },
+        {
+          "name": "Herakles Westwood",
+          "bet_type": "BACK",
+          "prob": 0.164,
+          "implied_prob": 0.1,
+          "edge": 0.064,
+          "sp": 10.0,
+          "stake_units": 17.79,
+          "confidence": "MEDIUM",
+          "reasoning": "Value: model 0.164 vs market 0.100 (edge 0.064)"
+        }
+      ],
+      "doctrines_triggered": [
+        "CHAOS_BLOOM",
+        "VETP_ECHO"
+      ],
+      "doctrine_details": [
+        {
+          "mode": "CHAOS_BLOOM",
+          "meaning": "Race is in chaos regime \u2014 high uncertainty.",
+          "position": "Reduce stakes or avoid. No reliable engine identified.",
+          "runner": null
+        },
+        {
+          "mode": "VETP_ECHO",
+          "meaning": "Historical pattern match: dual data consensus.",
+          "position": "Apply VETP memory bonus to Monbeg Genius.",
+          "runner": "Monbeg Genius"
+        }
+      ],
+      "verdict": "STRIKE",
+      "confidence": "HIGH",
+      "top_strike": "Monbeg Genius",
+      "each_way_pick": "Prends Garde A Toi",
+      "lay_alert": null,
+      "reasoning": "Value: model 0.292 vs market 0.029 (edge 0.262)",
+      "engine_timestamp": "2026-03-11T22:06:57.954494"
+    }
+  ]
+}

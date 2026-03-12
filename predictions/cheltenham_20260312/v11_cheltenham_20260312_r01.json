@@ -1,0 +1,89 @@
+{
+  "race_id": "cheltenham_20260312_r01",
+  "engine": "VELO_v11",
+  "race_number": 1,
+  "time": "13:20",
+  "title": "Ryanair Mares' Novices' Hurdle (Grade 2) \u2014 Dawn Run",
+  "distance": "2m1f",
+  "going": "GOOD",
+  "runners": 22,
+  "chaos_score": 58,
+  "regime": "chaos",
+  "bayes_top3": [
+    {
+      "name": "Bambino Fever",
+      "prob": 0.4028
+    },
+    {
+      "name": "Oldschool Outlaw",
+      "prob": 0.2873
+    },
+    {
+      "name": "Carrigmoornaspruce",
+      "prob": 0.1609
+    }
+  ],
+  "final_probs_top3": [
+    {
+      "name": "Bambino Fever",
+      "prob": 0.4028
+    },
+    {
+      "name": "Oldschool Outlaw",
+      "prob": 0.2873
+    },
+    {
+      "name": "Carrigmoornaspruce",
+      "prob": 0.1609
+    }
+  ],
+  "decisions": [
+    {
+      "name": "Oldschool Outlaw",
+      "bet_type": "BACK",
+      "prob": 0.2873,
+      "implied_prob": 0.2,
+      "edge": 0.0873,
+      "sp": 5.0,
+      "stake_units": 27.3,
+      "confidence": "MEDIUM",
+      "reasoning": "Value: model 0.287 vs market 0.200 (edge 0.087)"
+    },
+    {
+      "name": "Carrigmoornaspruce",
+      "bet_type": "BACK",
+      "prob": 0.1609,
+      "implied_prob": 0.0833,
+      "edge": 0.0776,
+      "sp": 12.0,
+      "stake_units": 21.17,
+      "confidence": "MEDIUM",
+      "reasoning": "Value: model 0.161 vs market 0.083 (edge 0.078)"
+    }
+  ],
+  "doctrines_triggered": [
+    "DOMINANT_ENGINE",
+    "CHAOS_BLOOM"
+  ],
+  "doctrine_details": [
+    {
+      "mode": "DOMINANT_ENGINE",
+      "meaning": "One horse dominates the probability field.",
+      "position": "Back Bambino Fever \u2014 clear engine advantage.",
+      "runner": "Bambino Fever"
+    },
+    {
+      "mode": "CHAOS_BLOOM",
+      "meaning": "Race is in chaos regime \u2014 high uncertainty.",
+      "position": "Reduce stakes or avoid. No reliable engine identified.",
+      "runner": null
+    }
+  ],
+  "verdict": "STRIKE",
+  "confidence": "MEDIUM",
+  "top_strike": "Oldschool Outlaw",
+  "each_way_pick": "Carrigmoornaspruce",
+  "lay_alert": null,
+  "reasoning": "Value: model 0.287 vs market 0.200 (edge 0.087)",
+  "engine_timestamp": "2026-03-11T22:06:57.952640"
+}

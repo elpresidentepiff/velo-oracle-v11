@@ -1,0 +1,62 @@
+{
+  "race_id": "cheltenham_20260312_r04",
+  "engine": "VELO_v11",
+  "race_number": 4,
+  "time": "15:20",
+  "title": "Paddy Power Stayers' Hurdle (Grade 1)",
+  "distance": "3m",
+  "going": "GOOD",
+  "runners": 11,
+  "chaos_score": 25,
+  "regime": "standard",
+  "bayes_top3": [
+    {
+      "name": "Teahupoo",
+      "prob": 0.2107
+    },
+    {
+      "name": "Impose Toi",
+      "prob": 0.1483
+    },
+    {
+      "name": "Honesty Policy",
+      "prob": 0.1475
+    }
+  ],
+  "final_probs_top3": [
+    {
+      "name": "Teahupoo",
+      "prob": 0.2107
+    },
+    {
+      "name": "Impose Toi",
+      "prob": 0.1483
+    },
+    {
+      "name": "Honesty Policy",
+      "prob": 0.1475
+    }
+  ],
+  "decisions": [
+    {
+      "name": "Impose Toi",
+      "bet_type": "BACK",
+      "prob": 0.1483,
+      "implied_prob": 0.0909,
+      "edge": 0.0574,
+      "sp": 11.0,
+      "stake_units": 15.78,
+      "confidence": "MEDIUM",
+      "reasoning": "Value: model 0.148 vs market 0.091 (edge 0.057)"
+    }
+  ],
+  "doctrines_triggered": [],
+  "doctrine_details": [],
+  "verdict": "STRIKE",
+  "confidence": "MEDIUM",
+  "top_strike": "Impose Toi",
+  "each_way_pick": null,
+  "lay_alert": null,
+  "reasoning": "Value: model 0.148 vs market 0.091 (edge 0.057)",
+  "engine_timestamp": "2026-03-11T22:06:57.953618"
+}
